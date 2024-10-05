@@ -12,15 +12,12 @@ University of Lincoln, UK</div>
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/opyMHjnkTxs/0.jpg)](https://www.youtube.com/watch?v=opyMHjnkTxs)
 
-
-
-
-Data preview: Detection of fruits and classification based on ripeness.
+Data preview: Video showing detection of fruits and classification based on ripeness.
 -----------------------------------------------------------------------
 
 ![strawberry annotation and prediction](https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/strawberry_annotation_prediction_new.png)
 
-Data preview: Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2)
+Figure Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2)
 ----------------------------------------------------------------------------------------------------
 
 ### The dataset
