@@ -1,4 +1,4 @@
-![image](/home/usman/Dataset/AOC/Usman/doc/images/logo.png)
+![image](/data/figure/logo.png)
 Lincoln’s Agri-OpenCore Fruit Dataset
 ===================================
 
