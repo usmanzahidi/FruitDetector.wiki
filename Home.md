@@ -10,9 +10,10 @@ University of Lincoln, UK</div>
 [Download](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444) [Sample Python Code](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector) [Contact us](mailto:gcielniak@lincoln.ac.uk)
 
 
-<video width="320" height="240" controls>
-  <source src="https://studio.youtube.com/video/opyMHjnkTxs/edit" type="video/mp4">
-</video>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/opyMHjnkTxs/0.jpg)](https://www.youtube.com/watch?v=opyMHjnkTxs)
+
+
+
 
 Data preview: Detection of fruits and classification based on ripeness.
 -----------------------------------------------------------------------
