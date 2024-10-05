@@ -1,4 +1,4 @@
-![image](https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png) Lincoln’s Agri-OpenCore Fruit Dataset ![image](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/innovate_logo.png)
+<img src="https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png" alt="drawing" width="150"/> Lincoln’s Agri-OpenCore Fruit Dataset             <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/innovate_logo.png" alt="drawing" width="150"/>
 ===================================
 [Usman A. Zahidi](https://staff.lincoln.ac.uk/13ef189a-a2cc-43f0-8cec-fa55b4435cd2), [Abdurrahman Yilmaz](https://karo.super.site/), [Ibrahim Hroob](https://karo.super.site/), [Grzegorz Cielniak](https://staff.lincoln.ac.uk/gcielniak)
 
