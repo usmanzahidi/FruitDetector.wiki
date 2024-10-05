@@ -31,6 +31,7 @@ Figure Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (
 ### The dataset
 
 This dataset contains strawberry images of two varieties, Driscoll's Katrina (variety A) and Driscoll's Zara (variety B), taken  three individuals of each. A total of 380 images are annotated with class  labels for fruit. Each strawberry is labelled as fruit irrespective of it's ripeness stage.The image and annotation attributes are given in Table 1.
+
 |**Attributes**  |  **Value** |
 |--|--|
 |Camera Name  |Framos  |
@@ -39,7 +40,7 @@ This dataset contains strawberry images of two varieties, Driscoll's Katrina (va
 |Sample Size (ALL, TRAIN, TEST, VAL)   |(380,247,97,37)   |
 |Illuminant  |Day light  |
 |Instances (ALL, TRAIN, TEST, VAL)  |(11456,7890,2088,1478)  |
-  
+
 
 ### Methodology
 
