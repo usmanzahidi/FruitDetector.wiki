@@ -4,8 +4,11 @@
 
 Lincoln Centre for Autonomous Systems
 University of Lincoln, UK
+<p align="center">
+[![Download](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png)]
+</p>
 
-[![Download](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png)](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444)
+(https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444)
 [![Code](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png)](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector)
 [![Code](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/contact.png)](mailto:gcielniak@lincoln.ac.uk)
 
