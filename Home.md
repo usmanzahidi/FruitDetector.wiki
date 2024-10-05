@@ -1,9 +1,14 @@
-<img src="https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png" alt="drawing" width="100"/> Lincoln’s Agri-OpenCore Fruit Dataset  <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/innovate_logo.png" alt="drawing" width="100"/>
+<img src="https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png" alt="drawing" width="100"/>Lincoln’s Agri-OpenCore Fruit Dataset  <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/innovate_logo.png" alt="drawing" width="100"/>
 ===================================
-[Usman A. Zahidi](https://staff.lincoln.ac.uk/13ef189a-a2cc-43f0-8cec-fa55b4435cd2), [Abdurrahman Yilmaz](https://karo.super.site/), [Ibrahim Hroob](https://karo.super.site/), [Grzegorz Cielniak](https://staff.lincoln.ac.uk/gcielniak)
 
-Lincoln Centre for Autonomous Systems
-University of Lincoln, UK
+
+<p align="center"><a href="https://staff.lincoln.ac.uk/13ef189a-a2cc-43f0-8cec-fa55b4435cd2">Usman A. Zahidi</a>
+<a href="">Abdurrahman Yilmaz</a>
+<a href="">Ibrahim Hroob</a>
+<a href="https://staff.lincoln.ac.uk/gcielniak">Grzegorz Cielniak</a></p>
+
+<p align="center">Lincoln Centre for Autonomous Systems</p>
+<p align="center">University of Lincoln, UK</p>
 <p align="center">
 <a href="[my/link](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png" width="150" height="50" border="10"/>
 <a href="[link](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png" width="225" height="50" border="10"/>
@@ -52,6 +57,7 @@ The average preciision (AP)  at different IoU intervals are given in Table 2.
 |Strawberry **Ripeness**  |Ripe & Unripe  |32.63|52.49|35.77|
 |Strawberry **Ripeness**  |Ripe  |26.35|\-|\-|
 |Strawberry **Ripeness**  |Unripe  |38.91|\-|\-|
+
    
 ---
 It is a living document, and we continuously update it with the latest information. If you have any questions or feedback, please don't hesitate to contact us. This work is supported by the Innovate UK grant for Agri-OpenCore project.
