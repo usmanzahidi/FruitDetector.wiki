@@ -5,14 +5,15 @@
 Lincoln Centre for Autonomous Systems
 University of Lincoln, UK
 <p align="center">
-[![Download](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png)]
+<a href="[my/link](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png" width="150" height="50" border="10"/>
+<a href="[link](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png" width="225" height="50" border="10"/>
+<a href="[link](mailto:gcielniak@lincoln.ac.uk)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/contact.png" width="150" height="50" border="10"/>
 </p>
 
-(https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444)
-[![Code](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png)](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector)
-[![Code](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/contact.png)](mailto:gcielniak@lincoln.ac.uk)
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/opyMHjnkTxs/0.jpg)](https://www.youtube.com/watch?v=opyMHjnkTxs)
+<p align="center">
+<a href="[my/link](https://www.youtube.com/watch?v=opyMHjnkTxs)"> <img 
+src="https://img.youtube.com/vi/opyMHjnkTxs/0.jpg" border="10"/>
+</p>
 
 Data preview: Video showing detection of fruits and classification based on ripeness.
 -----------------------------------------------------------------------
