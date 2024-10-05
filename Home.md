@@ -1,11 +1,11 @@
 ![image](https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png)
 Lincoln’s Agri-OpenCore Fruit Dataset
 ===================================
+<h3 style="text-align:center;">[Usman A. Zahidi](https://staff.lincoln.ac.uk/13ef189a-a2cc-43f0-8cec-fa55b4435cd2), [Abdurrahman Yilmaz](https://karo.super.site/), [Ibrahim Hroob](https://karo.super.site/), [Grzegorz Cielniak](https://staff.lincoln.ac.uk/gcielniak)</h3>
 
-[Usman A. Zahidi](https://staff.lincoln.ac.uk/13ef189a-a2cc-43f0-8cec-fa55b4435cd2), [Abdurrahman Yilmaz](https://karo.super.site/), [Ibrahim Hroob](https://karo.super.site/), [Grzegorz Cielniak](https://staff.lincoln.ac.uk/gcielniak)
-
-Lincoln Centre for Autonomous Systems  
-University of Lincoln, UK  
+<h3 style="text-align:center;">Lincoln Centre for Autonomous Systems</h3>  
+<h3 style="text-align:center;">University of Lincoln, UK</h3>  
+  
   
 
 [Download](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444) [Sample Python Code](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector) [Contact us](mailto:gcielniak@lincoln.ac.uk)
