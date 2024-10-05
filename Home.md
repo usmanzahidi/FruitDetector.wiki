@@ -1,19 +1,23 @@
 ![image](https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png)
 Lincoln’s Agri-OpenCore Fruit Dataset
 ===================================
-<h1 style="text-align:center;">[Usman A. Zahidi](https://staff.lincoln.ac.uk/13ef189a-a2cc-43f0-8cec-fa55b4435cd2), [Abdurrahman Yilmaz](https://karo.super.site/), [Ibrahim Hroob](https://karo.super.site/), [Grzegorz Cielniak](https://staff.lincoln.ac.uk/gcielniak)</h1>
 
-<h2 style="text-align:center;">Lincoln Centre for Autonomous Systems</h2>  
-<h3 style="text-align:center;">University of Lincoln, UK</h3>  
-  
-  
+[Usman A. Zahidi](https://staff.lincoln.ac.uk/13ef189a-a2cc-43f0-8cec-fa55b4435cd2), [Abdurrahman Yilmaz](https://karo.super.site/), [Ibrahim Hroob](https://karo.super.site/), [Grzegorz Cielniak](https://staff.lincoln.ac.uk/gcielniak)
 
+Lincoln Centre for Autonomous Systems
+University of Lincoln, UK</div>
+  
 [Download](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444) [Sample Python Code](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector) [Contact us](mailto:gcielniak@lincoln.ac.uk)
+
+
+<video width="320" height="240" controls>
+  <source src="https://studio.youtube.com/video/opyMHjnkTxs/edit" type="video/mp4">
+</video>
 
 Data preview: Detection of fruits and classification based on ripeness.
 -----------------------------------------------------------------------
 
-![strawberry annotation and prediction](file:///home/usman/Downloads/n/html/LAST-Straw_files/strawberry_annotation_prediction.png)
+![strawberry annotation and prediction](https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/strawberry_annotation_prediction_new.png)
 
 Data preview: Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2)
 ----------------------------------------------------------------------------------------------------
