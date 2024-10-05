@@ -4,8 +4,10 @@
 
 Lincoln Centre for Autonomous Systems
 University of Lincoln, UK</div>
-  
-[Download](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444) [Sample Python Code](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector) [Contact us](mailto:gcielniak@lincoln.ac.uk)
+[![Foo](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png)](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444)
+<img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png" alt="drawing" width="150"/>  
+(https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444) <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png" alt="drawing" width="225"/> (https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector) <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/contact.png" alt="drawing" width="150"/>  
+(mailto:gcielniak@lincoln.ac.uk)
 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/opyMHjnkTxs/0.jpg)](https://www.youtube.com/watch?v=opyMHjnkTxs)
