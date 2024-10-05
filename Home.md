@@ -1,4 +1,4 @@
-![image](/data/figure/logo.png)
+![image](https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png)
 Lincoln’s Agri-OpenCore Fruit Dataset
 ===================================
 
