@@ -23,7 +23,7 @@ src="https://img.youtube.com/vi/opyMHjnkTxs/0.jpg" border="10"/>
 Data preview: Video showing detection of fruits and classification based on ripeness.
 -----------------------------------------------------------------------
 
-![strawberry annotation and prediction](https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/strawberry_annotation_prediction_new.png)
+![strawberry annotation and prediction](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/strawberry_prediction_rgbd.png)
 
 Figure Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2)
 ----------------------------------------------------------------------------------------------------
