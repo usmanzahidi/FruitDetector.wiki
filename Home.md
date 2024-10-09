@@ -23,7 +23,7 @@ src="https://img.youtube.com/vi/opyMHjnkTxs/0.jpg" border="10"/>
 
 ![strawberry annotation and prediction](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/strawberry_prediction_rgbd.png)
 
-Figure Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2)
+<p align="left">Figure Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2)</p>
 ----------------------------------------------------------------------------------------------------
 
 ### The dataset
