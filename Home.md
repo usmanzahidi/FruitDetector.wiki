@@ -10,9 +10,7 @@
 <p align="center">Lincoln Centre for Autonomous Systems</p>
 <p align="center">University of Lincoln, UK</p>
 <p align="center">
-<a href="[my/link](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png" width="150" height="50" border="10"/>
-<a href="[link](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png" width="225" height="50" border="10"/>
-<a href="[link](mailto:gcielniak@lincoln.ac.uk)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/contact.png" width="150" height="50" border="10"/>
+<a href="[../..](https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png" width="150" height="50" border="10"/><a href="[../..](https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png" width="225" height="50" border="10"/><a href="[../..](mailto:gcielniak@lincoln.ac.uk)"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/contact.png" width="150" height="50" border="10"/>
 </p>
 
 <p align="center">
@@ -20,8 +18,8 @@
 src="https://img.youtube.com/vi/opyMHjnkTxs/0.jpg" border="10"/>
 </p>
 
-Data preview: Video showing detection of fruits and classification based on ripeness.
------------------------------------------------------------------------
+<p align="center">Data preview: Video showing detection of fruits and classification based on ripeness.</p>
+
 
 ![strawberry annotation and prediction](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/strawberry_prediction_rgbd.png)
 
@@ -29,17 +27,17 @@ Figure Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (
 ----------------------------------------------------------------------------------------------------
 
 ### The dataset
-
-This dataset contains strawberry images of two varieties, Driscoll's Katrina (variety A) and Driscoll's Zara (variety B), taken  three individuals of each. A total of 380 images are annotated with class  labels for fruit. Each strawberry is labelled as fruit irrespective of it's ripeness stage.The image and annotation attributes are given in Table 1.
+#### Strawberry
+This dataset contains strawberry images of two varieties, Driscoll's Katrina and Driscoll's Zara, grown at University of Lincoln at Riseholme during summer 2021 and fall 2022. A total of 380 images are annotated with class label fruit in first annotation and with class labels a. ripe, b. unripe in second annotations. Both annotations are provided in the dataset. The image and annotation attributes are given in Table 1.
 
 |**Attributes**  |  **Value** |
 |--|--|
 |Camera Name  |Framos  |
 |Camera Type  |RGB-D  |
 |Spatial Resolution  |1280x720 (359) / 640x480 (20)  |
-|Sample Size (ALL, TRAIN, TEST, VAL)   |(380,247,97,37)   |
+|Image count (ALL, TRAIN, TEST, VAL)   |(380,247,97,37)   |
 |Illuminant  |Day light  |
-|Instances (ALL, TRAIN, TEST, VAL)  |(11456,7890,2088,1478)  |
+|Fruit instances (ALL, TRAIN, TEST, VAL)  |(11456,7890,2088,1478)  |
 
 
 ### Methodology
