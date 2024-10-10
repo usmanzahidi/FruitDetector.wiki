@@ -23,7 +23,9 @@ src="https://img.youtube.com/vi/opyMHjnkTxs/0.jpg" border="10"/>
 
 
 ![strawberry annotation and prediction](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/strawberry_prediction_rgbd.png)
-<p align="left">Figure Original Image (Col 1), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2)</p>
+<p align="left">Strawberry: Original Image (Col 1, Row 1),Depth Image (Col 1, Row 2), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2), Annotated Depth (Col 3, Row 1), Predicted Depth (Col 3, Row 2)</p>
+
+
 ![tomato annotation and prediction](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/tomato_prediction_rgbd.png)
 <p align="left">Tomato: Original Image (Col 1, Row 1),Depth Image (Col 1, Row 2), Annotated Image (Col 2, row 1), Predicted Image (Col 2, row 2), Annotated Depth (Col 3, Row 1), Predicted Depth (Col 3, Row 2)</p>
 
