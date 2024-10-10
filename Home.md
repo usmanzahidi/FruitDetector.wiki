@@ -58,7 +58,7 @@ The dataset comprises tomato images from green-house (Flavourfresh), poly-tunnel
 |Image Distribution (TRAIN, TEST, VAL)   |(67,23,10) %   |
 |Class Distribution (Ripe, Unripe)   |(36,64) %   |
 |Illuminant  |Day light  |
-|Fruit count   |12347  |
+|Fruit count   |14821  |
 |Fruit distribution (TRAIN, TEST, VAL)  |(68.2,22.7,9.1) % |
 
 
