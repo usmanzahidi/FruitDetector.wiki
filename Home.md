@@ -59,7 +59,3 @@ The average preciision (AP)  at different IoU intervals are given in Table 2.
 |Strawberry **Ripeness**  |Ripe & Unripe  |32.63|52.49|35.77|
 |Strawberry **Ripeness**  |Ripe  |26.35|\-|\-|
 |Strawberry **Ripeness**  |Unripe  |38.91|\-|\-|
-
-   
----
-It is a living document, and we continuously update it with the latest information. If you have any questions or feedback, please don't hesitate to contact us. This work is supported by the Innovate UK grant for Agri-OpenCore project.
