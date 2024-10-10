@@ -35,11 +35,12 @@ This dataset contains strawberry images of two varieties, Driscoll's Katrina and
 
 |**Attributes**  |  **Value** |
 |--|--|
-|Camera Name  |Framos  |
+|Camera Name  |Framos (20), Realsense (360)  |
 |Camera Type  |RGB-D  |
 |Spatial Resolution  |1280x720 (359) / 640x480 (20)  |
 |Image count    |380   |
 |Image Distribution (TRAIN, TEST, VAL)   |(65,25,10) %   |
+|Class Distribution (Ripe, Unripe)   |(47,53) %   |
 |Illuminant  |Day light  |
 |Fruit count   |11456  |
 |Fruit distribution (TRAIN, TEST, VAL)  |(70,20,10) % |
@@ -55,7 +56,7 @@ The dataset comprises tomato images from green-house (Flavourfresh), poly-tunnel
 |Spatial Resolution  |1280x720 (21), 1920x1080 (40), 3840x2160 (21), 2048x1536 (70) |
 |Image count    |151   |
 |Image Distribution (TRAIN, TEST, VAL)   |(67,23,10) %   |
-|Class Distribution (Ripe, Unripe)   |(64,36) %   |
+|Class Distribution (Ripe, Unripe)   |(36,64) %   |
 |Illuminant  |Day light  |
 |Fruit count   |12347  |
 |Fruit distribution (TRAIN, TEST, VAL)  |(68.2,22.7,9.1) % |
