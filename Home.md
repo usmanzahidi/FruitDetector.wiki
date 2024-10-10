@@ -48,13 +48,23 @@ This dataset contains strawberry images of two varieties, Driscoll's Katrina and
 
 The dataset comprises tomato images from green-house (Flavourfresh), poly-tunnel (UoL) and  package house (Flavourfresh). The images were taken between August 2023 to August 2024. The variety is Piccolo vine tomatoes. Similar to strawberry dataset the annotations are provided in two COCO json files one having single label (fruit) and the other has two labels (ripe and unripe).
 
-
+|**Attributes**  |  **Value** |
+|--|--|
+|Camera Name  |Framos  |
+|Camera Type  |RGB-D  |
+|Spatial Resolution  |1280x720 (359) / 640x480 (20)  |
+|Image count    |380   |
+|Image Distribution (TRAIN, TEST, VAL)   |(65,25,10) %   |
+|Illuminant  |Day light  |
+|Fruit count   |11456  |
+|Fruit distribution (TRAIN, TEST, VAL)  |(70,20,10) % |
 
 
 ### Methodology
 
-A model is trained by Detectron2 Mask-RCNN from the annotations, a base model of Imagenet data trained on COCO Mask-RCNN was used on which futher training was performed on top of it. The SGD optimizer is employed for training with 60000 iterations. The distribution of train, test and validation datasets is given in Table 1. The augmentation parameter associated with training are a.Random crop b. Random Flip c. Random brightness within a given range d. Random contrast within a given range.  
+A model is trained by Detectron2 Mask-RCNN from the annotations, a base model of Imagenet data trained on COCO Mask-RCNN was used on which futher training was performed on top of it. The SGD optimizer is employed for training with 60000 iterations. The distribution of train, test and validation datasets is given in Table 1. The augmentation parameter associated with training are a.Random crop b. Random Flip c. Random brightness within a given range d. Random contrast within a given range.
 
+It should be noted that all training and validations are performed on RGB images only and depth channel is not employed during these processes. The depth channel is segmented later according to the mask prediction on RGB images. The dataset do not provide depth images corresponding to the colour images.  
   
 
 ### Performance Evaluation  
