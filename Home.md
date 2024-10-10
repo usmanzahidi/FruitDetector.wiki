@@ -1,4 +1,4 @@
-<img src="https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png" alt="drawing" width="100"/>Lincoln’s Agri-OpenCore Fruit Dataset  <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/innovate_logo.png" alt="drawing" width="100"/>
+<img src="https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png" alt="drawing" width="100"/>Lincoln’s Agri-OpenCore Fruit Dataset  <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/partners_logo.png" alt="drawing" width="200"/>
 ===================================
 
 
