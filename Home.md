@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-<a href="[my/link](https://www.youtube.com/watch?v=opyMHjnkTxs)"> <img 
+<a href="https://www.youtube.com/watch?v=opyMHjnkTxs"> <img 
 src="https://img.youtube.com/vi/opyMHjnkTxs/0.jpg" border="10"/>
 </p>
 
