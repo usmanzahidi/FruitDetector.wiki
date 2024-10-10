@@ -83,6 +83,6 @@ The average preciision (AP)  at different IoU intervals are given in Table 2.
 |**Model**  |  **Category** |**AP (IoU=0.50:0.95)**|**AP50 (IoU=0.50)**|**AP75 (IoU=0.75)**
 |--|--|--|--|--|
 |Tomato **Fruit**  |Fruit  |20.22|36.06|19.83|
-|Tomato **Ripeness**  |Ripe & Unripe  |32.63|52.49|35.77|
-|Tomato **Ripeness**  |Ripe  |26.35|\-|\-|
-|Tomato **Ripeness**  |Unripe  |38.91|\-|\-|
+|Tomato **Ripeness**  |Ripe & Unripe  |19.10|33.40|19.47|
+|Tomato **Ripeness**  |Ripe  |18.71|\-|\-|
+|Tomato **Ripeness**  |Unripe  |19.48|\-|\-|
