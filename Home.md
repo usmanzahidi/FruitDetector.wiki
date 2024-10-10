@@ -36,9 +36,11 @@ This dataset contains strawberry images of two varieties, Driscoll's Katrina and
 |Camera Name  |Framos  |
 |Camera Type  |RGB-D  |
 |Spatial Resolution  |1280x720 (359) / 640x480 (20)  |
-|Image count (ALL, TRAIN, TEST, VAL)   |(380,247,97,37)   |
+|Image count    |380   |
+|Image Distribution (TRAIN, TEST, VAL)   |(65,25,10) %   |
 |Illuminant  |Day light  |
-|Fruit instances (ALL, TRAIN, TEST, VAL)  |(11456,7890,2088,1478)  |
+|Fruit count   |11456  |
+|Fruit distribution (TRAIN, TEST, VAL)  |(70,20,10) % |
 
 
 ### Methodology
