@@ -50,13 +50,14 @@ The dataset comprises tomato images from green-house (Flavourfresh), poly-tunnel
 
 |**Attributes**  |  **Value** |
 |--|--|
-|Camera Name  |Framos  |
-|Camera Type  |RGB-D  |
-|Spatial Resolution  |1280x720 (359) / 640x480 (20)  |
-|Image count    |380   |
-|Image Distribution (TRAIN, TEST, VAL)   |(65,25,10) %   |
+|Camera Names  |Framos, Realsense, Desptech 4K, iPhone 8  |
+|Camera Type  |RGB, RGBD  |
+|Spatial Resolution  |1280x720 (21), 1920x1080 (40), 3840x2160 (21), 2048x1536 (70) |
+|Image count    |151   |
+|Image Distribution (TRAIN, TEST, VAL)   |(67,23,10) %   |
+|Class Distribution (Ripe, Unripe)   |(64,36) %   |
 |Illuminant  |Day light  |
-|Fruit count   |11456  |
+|Fruit count   |12347  |
 |Fruit distribution (TRAIN, TEST, VAL)  |(70,20,10) % |
 
 
