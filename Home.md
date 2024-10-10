@@ -44,6 +44,12 @@ This dataset contains strawberry images of two varieties, Driscoll's Katrina and
 |Fruit count   |11456  |
 |Fruit distribution (TRAIN, TEST, VAL)  |(70,20,10) % |
 
+#### Tomato
+
+The dataset comprises tomato images from green-house (Flavourfresh), poly-tunnel (UoL) and  package house (Flavourfresh). The images were taken between August 2023 to August 2024. The variety is Piccolo vine tomatoes. Similar to strawberry dataset the annotations are provided in two COCO json files one having single label (fruit) and the other has two labels (ripe and unripe).
+
+
+
 
 ### Methodology
 
