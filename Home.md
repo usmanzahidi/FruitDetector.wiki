@@ -1,14 +1,14 @@
-<img src="https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png" alt="drawing" width="100"/>Lincoln’s Agri-OpenCore Fruit Dataset  <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/partners_logo.png" alt="drawing" width="200"/>
-===================================
+[<img src="https://github.com/usmanzahidi/FruitDetector/blob/bdbb8dd3ad0c3653e78853b1774a04d6839e9813/data/figure/logo.png" alt="drawing" width="100"/>Lincoln’s Agri-OpenCore Fruit Dataset  <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/partners_logo.png" alt="drawing" width="200"/>
+===================================]:#
 
 
-<p align="center"><a href="https://staff.lincoln.ac.uk/75a03a37-3e31-4e94-8e9b-3280b47e0be4">Usman A. Zahidi</a>
+[<p align="center"><a href="https://staff.lincoln.ac.uk/75a03a37-3e31-4e94-8e9b-3280b47e0be4">Usman A. Zahidi</a>
 <a href="https://staff.lincoln.ac.uk/92580f8e-1e6e-47f9-b8ad-2e5a3c198157">Abdurrahman Yilmaz</a>
 <a href="">Ibrahim Hroob</a>
-<a href="https://staff.lincoln.ac.uk/gcielniak">Grzegorz Cielniak</a></p>
+<a href="https://staff.lincoln.ac.uk/gcielniak">Grzegorz Cielniak</a></p>]:#
 
-<p align="center">Lincoln Centre for Autonomous Systems</p>
-<p align="center">University of Lincoln, UK</p>
+[<p align="center">Lincoln Centre for Autonomous Systems</p>]:#
+[<p align="center">University of Lincoln, UK</p>]:#
 
 <p align="center">
 <a href="https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png" width="150" height="50" border="10"/><a href="https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png" width="225" height="50" border="10"/><a href="mailto:gcielniak@lincoln.ac.uk"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/contact.png" width="150" height="50" border="10"/>
