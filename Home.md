@@ -11,8 +11,7 @@
 [<p align="center">University of Lincoln, UK</p>]:#
 
 <p align="center">
-<a href="https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector/Datasets&fileid=6543444"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png" width="150" height="50" border="10"/><a href="https://github.com/LCAS/fruit_detector/tree/main/src/aoc_fruit_detector"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/code.png" width="225" height="50" border="10"/><a href="mailto:gcielniak@lincoln.ac.uk"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/contact.png" width="150" height="50" border="10"/>
-</p>
+<a href="https://lcas.lincoln.ac.uk/nextcloud/index.php/apps/files/?dir=/shared/L-CAS/Agri-OpenCore/fruit_detector&fileid=6542736"> <img src="https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/download.png" width="150" height="50" border="10"/></p>
 
 The FruitDetector module is a part of larger Agri-OpenCore framework and provides trained Mask-RCNN models for instance segmentation of Strawberries and Tomatoes. The datasets employed for training and test are also shared for evaluation purpose. A ROS bag file is also provided for testing the integration of the module into ROS. 
 
