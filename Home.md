@@ -65,6 +65,10 @@ The dataset comprises tomato images from green-house (Flavourfresh), poly-tunnel
 |Fruit count   |14821  |
 |Fruit distribution (TRAIN, TEST, VAL)  |(68.2,22.7,9.1) % |
 
+![mask_area](https://github.com/usmanzahidi/FruitDetector/blob/main/data/figure/mask_area_test_dataset.png)
+<p align="left">Tomato: Mask area for test dataset</p>
+
+
 
 ### Methodology
 
